@@ -49,3 +49,5 @@ The raw data is not in the repository because its licence is unclear. `data/SOUR
 - Financing, dividend tax, import duties, VAT relief and abandonment are not modelled.
 
 Educational project. Not investment advice. Well data: Secretaría de Energía, Argentina. Prices: World Bank.
+
+Code: MIT licence (`LICENSE`). The licence does not cover the third-party data, see `data/SOURCES.md`.
