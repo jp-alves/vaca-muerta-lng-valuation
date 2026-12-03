@@ -1,0 +1,12 @@
+name: vaca-muerta
+channels:
+  - defaults
+dependencies:
+  - python=3.12
+  - numpy=2.5
+  - pandas=3.1
+  - scipy=1.18
+  - matplotlib=3.11
+  - openpyxl
+  - jupyter
+  - pytest
